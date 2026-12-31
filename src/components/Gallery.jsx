@@ -3,9 +3,9 @@ import { ArrowUpRight, Play } from "lucide-react";
 import plantsimg from "../assets/Images/plants.webp";
 import fishbreedingimg from "../assets/Images/fish_breeding.webp";
 import shrimpimg from "../assets/Images/shrimps_caryfish.webp";
-import guppyvideo from "../assets/Videos/guppy_fish.mp4";
-import bettavideo from "../assets/Videos/betta_fish.mp4";
-import ornamnetalfishvideo from "../assets/Videos/ornamental_fish.mp4";
+import guppyvideo from "../assets/videos/guppy_fish.mp4";
+import bettavideo from "../assets/videos/betta_fish.mp4";
+import ornamnetalfishvideo from "../assets/videos/ornamental_fish.mp4";
 
 const galleryItems = [
   {
