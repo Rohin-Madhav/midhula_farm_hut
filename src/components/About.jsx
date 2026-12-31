@@ -1,4 +1,5 @@
 import { ArrowUpRight, Fish, Heart, Sparkles } from "lucide-react";
+import aboutimg from "../assets/Images/aboutImg.webp";
 
 const About = () => {
   return (
@@ -8,7 +9,7 @@ const About = () => {
         <div className="relative">
           <div className="aspect-[4/5] overflow-hidden bg-[#DCE2D8]">
             <img
-              src="/images/about-farm.jpg"
+              src={aboutimg}
               alt="Midhula Farm Hut aquarium and ornamental fish"
               className="h-full w-full object-cover"
               loading="lazy"
@@ -30,7 +31,7 @@ const About = () => {
           </p>
 
           <h2 className="text-3xl font-semibold leading-tight tracking-tight text-[#10231E] md:text-5xl">
-            Bringing the beauty of aquatic life closer to you.
+            Bringing the beauty of aquatic life closer to you
           </h2>
 
           <p className="mt-6 text-sm leading-8 text-[#68736B]">
@@ -70,15 +71,7 @@ const About = () => {
             </div>
           </div>
 
-          <a
-            href="https://www.instagram.com/midhula_farm_hut/"
-            target="_blank"
-            rel="noreferrer"
-            className="mt-8 inline-flex items-center gap-3 bg-[#10231E] px-6 py-4 text-xs font-semibold uppercase tracking-wider text-white transition hover:bg-[#263C32]"
-          >
-            Discover Our Story
-            <ArrowUpRight size={16} />
-          </a>
+         
         </div>
       </div>
     </section>

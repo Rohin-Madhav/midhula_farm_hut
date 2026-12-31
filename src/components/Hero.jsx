@@ -3,7 +3,6 @@ import {
   ArrowLeft,
   ArrowRight,
   ArrowUpRight,
-  MessageCircle,
   Sparkles,
   Tag,
 } from "lucide-react";
@@ -58,7 +57,7 @@ const Hero = () => {
   };
 
   return (
-    <section className="bg-[#F0F0E7] px-4 pb-12 pt-28 sm:px-8 lg:px-14">
+    <section id="home" className="bg-[#F0F0E7] px-4 pb-12 pt-28 sm:px-8 lg:px-14">
       <div className="relative mx-auto max-w-[1500px] overflow-hidden rounded-2xl bg-[#10231E]">
         <div className="grid min-h-[570px] lg:grid-cols-2">
           {/* LEFT CONTENT */}
@@ -103,12 +102,16 @@ const Hero = () => {
               </a>
 
               <a
-                href="https://wa.me/91XXXXXXXXXX"
+                href="https://wa.me/918129120437"
                 target="_blank"
                 rel="noreferrer"
                 className="flex items-center gap-2 text-xs text-white/70 transition hover:text-white"
               >
-                <MessageCircle size={17} />
+                <i
+                  className="fa fa-whatsapp"
+                  style={{ fontSize: "30px", lineHeight: 1 }}
+                  aria-hidden="true"
+                />
                 Enquire now
               </a>
             </div>

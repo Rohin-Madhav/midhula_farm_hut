@@ -1,7 +1,7 @@
-import {  MessageCircle, ArrowUpRight, ArrowUp } from "lucide-react";
+import { ArrowUpRight, ArrowUp } from "lucide-react";
 
 const Footer = () => {
-  const whatsappLink = "https://wa.me/91XXXXXXXXXX";
+  const whatsappLink = "https://wa.me/918129120437";
 
   return (
     <footer className="bg-[#10231E] px-5 pb-8 pt-16 text-[#F0F0E7] md:px-12 lg:px-20">
@@ -31,7 +31,11 @@ const Footer = () => {
                 aria-label="Instagram"
                 className="flex h-10 w-10 items-center justify-center border border-white/20 transition hover:border-[#A8B99D] hover:text-[#A8B99D]"
               >
-                
+                <i
+                  className="fa fa-instagram"
+                  style={{ fontSize: "30px", lineHeight: 1 }}
+                  aria-hidden="true"
+                />
               </a>
 
               <a
@@ -41,7 +45,11 @@ const Footer = () => {
                 aria-label="WhatsApp"
                 className="flex h-10 w-10 items-center justify-center border border-white/20 transition hover:border-[#A8B99D] hover:text-[#A8B99D]"
               >
-                <MessageCircle size={17} />
+                <i
+                  className="fa fa-whatsapp"
+                  style={{ fontSize: "30px", lineHeight: 1 }}
+                  aria-hidden="true"
+                />
               </a>
             </div>
           </div>
@@ -63,11 +71,7 @@ const Footer = () => {
                   Collections
                 </a>
               </li>
-              <li>
-                <a href="#products" className="transition hover:text-white">
-                  Products
-                </a>
-              </li>
+            
               <li>
                 <a href="#gallery" className="transition hover:text-white">
                   Gallery

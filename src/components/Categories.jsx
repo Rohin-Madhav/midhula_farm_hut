@@ -1,32 +1,28 @@
 import { ArrowUpRight } from "lucide-react";
+import ornamentalfishimg from "../assets/Images/ornamental.webp";
+import bettaimg from "../assets/Images/betta.webp";
+import aquariumimg from "../assets/Images/aquarium.webp";
+import accessoriesimg from "../assets/Images/accessories.webp";
 
 const categories = [
   {
-    number: "01",
     name: "Ornamental Fish",
-    description: "Explore beautiful aquatic companions.",
-    image: "/images/category-fish.jpg",
+    image: ornamentalfishimg,
     link: "#products",
   },
   {
-    number: "02",
     name: "Betta Collection",
-    description: "Discover colours and unique patterns.",
-    image: "/images/category-betta.jpg",
+    image: bettaimg,
     link: "#products",
   },
   {
-    number: "03",
     name: "Aquariums",
-    description: "Create your own underwater world.",
-    image: "/images/category-aquarium.jpg",
+    image: aquariumimg,
     link: "#products",
   },
   {
-    number: "04",
     name: "Accessories",
-    description: "Everything for a beautiful aquarium.",
-    image: "/images/category-accessories.jpg",
+    image: accessoriesimg,
     link: "#products",
   },
 ];
@@ -41,12 +37,8 @@ const Categories = () => {
         {/* SECTION HEADER */}
         <div className="mb-12 flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
           <div>
-            <p className="mb-4 text-[10px] font-semibold uppercase tracking-[0.3em] text-[#75836F]">
-              DISCOVER OUR COLLECTION
-            </p>
-
             <h2 className="font-serif text-4xl text-[#10231E] sm:text-5xl lg:text-6xl">
-              Find your favourites.
+              Find your favourites
             </h2>
 
             <p className="mt-4 max-w-lg text-sm leading-7 text-[#647066]">

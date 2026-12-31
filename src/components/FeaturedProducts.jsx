@@ -1,4 +1,4 @@
-import { ArrowRight, MessageCircle } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 
 const products = [
   {
@@ -28,7 +28,7 @@ const products = [
 ];
 
 const FeaturedProducts = () => {
-  const whatsappLink = "https://wa.me/91XXXXXXXXXX";
+  const whatsappLink = "https://wa.me/918129120437";
 
   return (
     <section
@@ -93,7 +93,11 @@ const FeaturedProducts = () => {
                   rel="noreferrer"
                   className="mt-5 flex w-full items-center justify-center gap-2 border border-[#10231E] px-4 py-3 text-xs font-semibold text-[#10231E] transition hover:bg-[#10231E] hover:text-white"
                 >
-                  <MessageCircle size={15} />
+                  <i
+                    className="fa fa-whatsapp"
+                    style={{ fontSize: "30px", lineHeight: 1 }}
+                    aria-hidden="true"
+                  />
                   Enquire Now
                 </a>
               </div>

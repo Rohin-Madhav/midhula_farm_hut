@@ -1,14 +1,8 @@
-import {
-  ArrowUpRight,
-  
-  MessageCircle,
-  MapPin,
-  Phone,
-} from "lucide-react";
+import { ArrowUpRight, MapPin, Phone } from "lucide-react";
 
 const Contact = () => {
-  const whatsappLink = "https://wa.me/91XXXXXXXXXX";
-  const phoneNumber = "+91 XXXXXXXXXX";
+  const whatsappLink = "https://wa.me/918129120437";
+  const phoneNumber = "+91 8129120437";
 
   return (
     <section id="contact" className="bg-[#F0F0E7] px-5 py-20 md:px-12 lg:px-20">
@@ -35,7 +29,11 @@ const Contact = () => {
               rel="noreferrer"
               className="mt-8 inline-flex w-fit items-center gap-3 bg-[#A8B99D] px-6 py-4 text-xs font-semibold uppercase tracking-wider text-[#10231E] transition hover:bg-white"
             >
-              <MessageCircle size={17} />
+              <i
+                className="fa fa-whatsapp"
+                style={{ fontSize: "30px", lineHeight: 1 }}
+                aria-hidden="true"
+              />
               Chat on WhatsApp
               <ArrowUpRight size={16} />
             </a>
@@ -54,7 +52,11 @@ const Contact = () => {
                 rel="noreferrer"
                 className="group flex items-start gap-4"
               >
-                <MessageCircle className="mt-1 text-[#A8B99D]" size={20} />
+                <i
+                  className="fa fa-whatsapp mt-1 text-[#A8B99D]"
+                  style={{ fontSize: "24px", lineHeight: 1 }}
+                  aria-hidden="true"
+                />
                 <div>
                   <p className="text-xs uppercase tracking-wider text-[#A8B99D]">
                     WhatsApp
@@ -63,16 +65,6 @@ const Contact = () => {
                     Chat with us
                   </p>
                 </div>
-                <ArrowUpRight className="ml-auto text-[#A8B99D]" size={17} />
-              </a>
-
-              <a
-                href="https://www.instagram.com/midhula_farm_hut/"
-                target="_blank"
-                rel="noreferrer"
-                className="group flex items-start gap-4"
-              >
-                
                 <ArrowUpRight className="ml-auto text-[#A8B99D]" size={17} />
               </a>
 

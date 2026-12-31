@@ -11,7 +11,7 @@ const Home = () => {
         <div>
           <Hero/>
           <Categories/>
-          <FeaturedProducts/>
+          {/* <FeaturedProducts/> */}
           <Gallery/>
           <About/>
           <Contact/>

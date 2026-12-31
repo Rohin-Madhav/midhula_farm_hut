@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Menu, X, ArrowUpRight, MessageCircle } from "lucide-react";
+import { Menu, X, ArrowUpRight } from "lucide-react";
 
 import Logo from "../assets/Logo/Midhula_Farm_Hut.png";
 
@@ -14,7 +14,7 @@ const Navbar = () => {
     { name: "Contact", href: "#contact" },
   ];
 
-  const whatsappLink = "https://wa.me/91XXXXXXXXXX";
+  const whatsappLink = "https://wa.me/918129120437";
 
   return (
     <header className="sticky top-0 z-50 w-full border-b border-white/10 bg-[#10231E]">
@@ -58,7 +58,11 @@ const Navbar = () => {
           rel="noopener noreferrer"
           className="hidden items-center gap-2 rounded-full bg-[#F0F0E7] px-5 py-3 text-xs font-semibold text-[#10231E] transition duration-300 hover:bg-[#A8B99D] lg:flex"
         >
-          <MessageCircle size={15} />
+          <i
+            className="fa fa-whatsapp"
+            style={{ fontSize: "30px", lineHeight: 1 }}
+            aria-hidden="true"
+          />
           WhatsApp Us
           <ArrowUpRight size={15} />
         </a>
@@ -103,7 +107,11 @@ const Navbar = () => {
             rel="noopener noreferrer"
             className="mt-7 flex items-center justify-center gap-3 rounded-full bg-[#F0F0E7] px-5 py-4 text-sm font-semibold text-[#10231E]"
           >
-            <MessageCircle size={17} />
+            <i
+              className="fa fa-whatsapp"
+              style={{ fontSize: "30px", lineHeight: 1 }}
+              aria-hidden="true"
+            />
             Chat with us on WhatsApp
             <ArrowUpRight size={17} />
           </a>

@@ -1,1 +1,15 @@
 @import "tailwindcss";
+
+Custom fish cursor
+body,
+a,
+button,
+[role="button"],
+input,
+select,
+textarea {
+  cursor:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'%3E%3Cg transform='rotate(-15 20 20)'%3E%3Cellipse cx='19' cy='20' rx='11' ry='7' fill='%2310231E' stroke='%23A8B99D' stroke-width='1.5'/%3E%3Cpath d='M9 20 L2 13 L2 27 Z' fill='%23A8B99D' stroke='%2310231E' stroke-width='1'/%3E%3Cpath d='M17 14 Q20 9 24 14' fill='%23A8B99D'/%3E%3Ccircle cx='25' cy='18' r='1.5' fill='white'/%3E%3Ccircle cx='25.4' cy='18' r='.7' fill='%2310231E'/%3E%3C/g%3E%3C/svg%3E")
+      20 20,
+    auto;
+}
